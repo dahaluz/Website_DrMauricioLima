@@ -1,0 +1,78 @@
+Attached Element Context from Integrated Browser
+
+Element: p.hero__scroll.scroll-reveal.is-visible
+
+URL: file:///D:/m/index.html
+
+HTML Path: section.hero > div.hero__info > p.hero__scroll.scroll-reveal.is-visible
+
+Outer HTML:
+```html
+<p class="hero__scroll scroll-reveal is-visible" data-reveal=""><i></i>Role para ver</p>
+```
+
+Dimensions:
+- top: 678px
+- left: 0px
+- width: 585px
+- height: 44px
+
+CSS:
+```css
+*, *::before, *::after { box-sizing: border-box; }
+h1, h2, h3, h4, p { margin: 0; }
+.hero__scroll { position: absolute; left: 50%; translate: -50% 0; display: flex; align-items: center; gap: 12px; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--text-soft); }
+.hero__scroll { left: calc(-1 * var(--gut)); right: calc(-1 * var(--gut)); justify-content: center; translate: none; }
+.reveal-ready .scroll-reveal { opacity: 0; translate: 0 24px; transition: opacity .7s ease, translate .7s cubic-bezier(.2, .8, .2, 1); }
+.reveal-ready .scroll-reveal.is-visible { opacity: 1; translate: 0 0; }
+
+/* Pseudo-elements */
+::selection { background: #03a9d3; color: #fff; }
+
+/* Inherited */
+.hero, .capa, .bento__card--grande, .agendar__card, .overlay__foto { color: var(--text) }
+body { font-family: var(--sans); font-size: 16px; line-height: 1.6; color: var(--text) }
+
+/* Resolved values */
+margin: 0px;
+transition: opacity 0.7s, translate 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+align-items: center;
+background-attachment: scroll;
+background-clip: border-box;
+background-color: rgba(0, 0, 0, 0);
+background-image: none;
+background-origin: padding-box;
+background-position-x: 0%;
+background-position-y: 0%;
+background-repeat: repeat;
+background-size: auto;
+box-sizing: border-box;
+color: rgba(255, 255, 255, 0.74);
+column-gap: 12px;
+display: flex;
+font-family: Inter, Helvetica, Arial, sans-serif;
+font-size: 11px;
+height: 44px;
+justify-content: center;
+left: -20.4px;
+letter-spacing: 2.2px;
+line-height: 17.6px;
+margin-block-end: 0px /*UA*/;
+margin-block-start: 0px /*UA*/;
+margin-inline-end: 0px /*UA*/;
+margin-inline-start: 0px /*UA*/;
+opacity: 1;
+position: absolute;
+right: -20.4px;
+row-gap: 12px;
+text-transform: uppercase;
+translate: 0px;
+unicode-bidi: isolate /*UA*/;
+width: 584.8px;
+
+/* CSS variables */
+--text: #ffffff;
+--text-soft: rgba(255, 255, 255, .74);
+--gut: clamp(20px, 3.4vw, 48px);
+--sans: "Inter", Helvetica, Arial, sans-serif;
+```

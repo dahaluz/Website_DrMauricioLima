@@ -1,0 +1,68 @@
+Attached Element Context from Integrated Browser
+
+Element: img
+
+URL: file:///D:/m/index.html
+
+HTML Path: section#consultorio.cream.galeria > div.galeria__trilho > figure.foto.foto--retrato.scroll-reveal.is-visible > img
+
+Outer HTML:
+```html
+<img src="assets/img/ig-cons-1.jpg" alt="Dr. Maurício Lima no consultório" loading="lazy" style="object-position:50% 30%">
+```
+
+Dimensions:
+- top: 296px
+- left: 428px
+- width: 349px
+- height: 465px
+
+CSS:
+```css
+element { object-position:50% 30% }
+*, *::before, *::after { box-sizing: border-box; }
+img { display: block; max-width: 100%; }
+.foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; transition: transform 1s var(--ease); }
+.foto:hover img { transform: scale(1.04); }
+
+/* Pseudo-elements */
+::selection { background: #03a9d3; color: #fff; }
+
+/* Inherited */
+.galeria__trilho { cursor: grab }
+.cream { color: var(--ink) }
+body { font-family: var(--sans); font-size: 16px; line-height: 1.6; color: var(--text) }
+
+/* Resolved values */
+background-attachment: scroll;
+background-clip: border-box;
+background-color: rgba(0, 0, 0, 0);
+background-image: none;
+background-origin: padding-box;
+background-position-x: 0%;
+background-position-y: 0%;
+background-repeat: repeat;
+background-size: auto;
+box-sizing: border-box;
+color: rgb(12, 34, 48);
+cursor: grab;
+display: block;
+font-family: Inter, Helvetica, Arial, sans-serif;
+font-size: 16px;
+height: 446.875px;
+line-height: 25.6px;
+max-width: 100%;
+object-fit: cover;
+object-position: 50% 30%;
+overflow-clip-margin: content-box /*UA*/;
+overflow-x: clip /*UA*/;
+overflow-y: clip /*UA*/;
+transform: matrix(1.03999, 0, 0, 1.03999, 0, 0);
+width: 335.15px;
+
+/* CSS variables */
+--text: #0c2230;
+--sans: "Inter", Helvetica, Arial, sans-serif;
+--ink: #0c2230;
+--ease: cubic-bezier(.2, .8, .2, 1);
+```
